@@ -196,7 +196,7 @@ function ViewPlantPage() {
               objectFit: "cover",
               maxWidth: 300,
             }}
-            image={selectedNote.imageUrl || "/src/assets/default.jpg"}
+            image={selectedNote.imageUrl || "/public/default.jpg"}
             alt={selectedNote.title}
           />
 
@@ -311,7 +311,7 @@ function ViewPlantPage() {
         {/* Image */}
         <CardMedia
           component="img"
-          image={selectedNote.imageUrl || "/src/assets/default.jpg"}
+          image={selectedNote.imageUrl || "/public/default.jpg"}
           alt={selectedNote.title}
           sx={{
             height: 150,
